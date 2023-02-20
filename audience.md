@@ -10,9 +10,3 @@ I did global research on my target audience and these are the most important poi
 * A lot of people use skincare primarily to get rid or ease their skin related problems, and protect their skin from environmental and internal damage 
 * Korean skincare is the most popular, followed by natural and vegan skincare
 
-
-Methods that can be used for research:
-
-*  https://cmdmethods.nl/cards/stepping-stones/empathy-map
-*  https://cmdmethods.nl/cards/field/interview
-*  https://cmdmethods.nl/cards/field/focus-group
