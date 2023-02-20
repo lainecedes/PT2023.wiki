@@ -1,8 +1,14 @@
 # Requirements List
 
-Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
+I've made a requirement list based on my job stories regarding my feature (Filtering). I've also categorized them according to the MoSCoW method.
 
-Methods that can be used for research:
+The requirements that I've come up with:
 
-*  https://cmdmethods.nl/cards/stepping-stones/requirement-list
-*  https://en.wikipedia.org/wiki/MoSCoW_method
+* The user should be able to see what (kind) of filters are selected (Must)
+* The user should have the option to remove all filters as well as a few (Must)
+* The user can select multiple filters (Must)
+* The user should see the filters on profiles as tags (Between Must and Should)
+* The user should be able to see the number of results based on his filter choices (Must)
+* A question mark symbol for people, where people can have a mini popup with more information on terms that they might not be familiar with, for example: the Fitzpatrick Scale (Should, Could)
+
+
