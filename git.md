@@ -3,12 +3,16 @@
 Write about how you version control your application.
 
 *  Do you use different branches for different features?
+Currently I use just the main branch
+
 *  How do you write your commit messages?
+
 *  When do you commit?
 
 Additionally you can explain how you use GitHub.
 
 *  Do you use the commandline and what commands do you typically use?
+
 *  Do you use a GUI or the version control build into your code editor?
 
 Did you encounter any problems while setting up GitHub?
