@@ -26,4 +26,3 @@
 * [Feedback](https://github.com/lainecedes/PT2023/wiki/feedback)
 * [Process](https://github.com/lainecedes/PT2023/wiki/process)
 * [Resources](https://github.com/lainecedes/PT2023/wiki/resources)
-* [Sources] (https://github.com/lainecedes/PT2023/wiki/sources)
