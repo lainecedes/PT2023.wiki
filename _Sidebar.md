@@ -19,7 +19,7 @@
 
 # Client-side
 * [✨ -  Progressive Enhancement](https://github.com/lainecedes/PT2023/wiki/enhancement)
-* [API's research](https://github.com/lainecedes/PT2023/wiki/api)
+* [🔎 API's research](https://github.com/lainecedes/PT2023/wiki/api)
 * [Client-side Component](https://github.com/lainecedes/PT2023/wiki/component)
 
 # Meta
