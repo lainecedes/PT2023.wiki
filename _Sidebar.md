@@ -7,7 +7,7 @@
 * [🖥️ - Interface](https://github.com/lainecedes/PT2023/wiki/interface)
 
 # Configuration
-* [Version Control](https://github.com/lainecedes/PT2023/wiki/git)
+* [🔧 - Version Control](https://github.com/lainecedes/PT2023/wiki/git)
 * [🤖 -  Local Dev Environment](https://github.com/lainecedes/PT2023/wiki/local)
 * [Linters and Standards](https://github.com/lainecedes/PT2023/wiki/linters)
 * [Deployment](https://github.com/lainecedes/PT2023/wiki/deployment)
