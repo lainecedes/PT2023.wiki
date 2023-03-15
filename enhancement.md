@@ -35,3 +35,9 @@ When you turn off Javascript, it just gives you a message saying that you can't 
 
 
 You can solve this by coding your website with pure HTML and CSS, and making sure that your HTML is semantically correct. With this, you’re sure that your website works without any scripts, and people with old browsers that miss that functionality can still view your website correctly. It might not be as dynamic ad with Javascript, but it’s the simple content that counts!
+
+## Radiance using HTML, CSS and Javascript
+
+## Radiance using HTML/CSS
+
+## Radiance only using HTML
