@@ -37,5 +37,13 @@ And each new added profile has:
 <img width="432" alt="Screenshot 2023-03-15 at 20 33 05" src="https://user-images.githubusercontent.com/65594330/225422788-6de71e90-3726-4d06-98a3-1db1aa9687ee.png">
 
 ## Showing data with express-handlebars
+With the help of the language guide of Handlebars, I managed to send the data to my view, where I could define it with an `{{#each data}}` bracket. This bracket is helpful for if you want to loop through a list of data. So if multiple filters are selected, all of the data will show in photo card style profiles, with the filter tags included.
+
+<img width="400" alt="Screenshot 2023-03-15 at 22 43 53" src="https://user-images.githubusercontent.com/65594330/225450890-9d8f8d57-8695-46a9-b71a-39984066b6bc.png">
+
+<img width="300" alt="Screenshot 2023-03-15 at 22 44 52" src="https://user-images.githubusercontent.com/65594330/225450900-c558e342-ab94-47ee-b128-1783c2fc51db.png">
+<img width="300" alt="Screenshot 2023-03-15 at 22 44 39" src="https://user-images.githubusercontent.com/65594330/225450915-9fa37434-0f91-49fa-93e0-23a3b9bc0db2.png">
+
+
 
 
