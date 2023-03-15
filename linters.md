@@ -1,35 +1,28 @@
 # Linters and formatters
 
-Write about how you implemented linters and how you researched them.
-
-## What is a linter?
-A linter is a tool to help inprove your code
+A linter is a tool to help improve your code.
 The advantages of linting are 
 * Fewer errors while developing,
 * Readable, maintainable and more consistent code
 * Fewer discussions about code style and aesthetic choices during code reviews
 and more.
 
-https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
 
-## Research
-*  What linters did you research and why did you chose a specific linter to install into your project?
-I've researched ESLint
+## ESLint
+ESlint is an open source project that helps you find and fix problems with your javascript code.  It looks up faults and errors inside and makes your code more consistent. It also has extra plugins and other configurations, so developers can “mix and combine” them and make their own rules to check their code for faults and error efficiently.
 
-*  How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
-I use Prettier as an extension via VS Code, and ESLint through npm run script.
+I've tried out ESLint via the command line(npm run script), and it worked, but it saw everything as faulty because I haven't configured my own rules yet.
 
-## Configuration
+## Stylelint
+Stylelint works just as ESlint, but with configurations for CSS. This is handy for if you want to check your CSS stylesheet on faulty code. It also supports plugins, so you can create your own custom rules.
 
-*  How did you configure the linters and what rules are you using?
-Since it's my first time using a linter, i've decided to go with the default configuration
+## Visual Studio Code Linter
+Visual Studio Code has a built in linter that works just as the 2 above. It has a live feature, that checks your code every time you make changes. This is handy for if you don’t want to check code manually and want to see results right away
 
-## What is a formatter?
-indentation of tags, string content to determin hierarchy and nesting. this can help with more cleaner, better readable and consistent code.
+## Prettier
+Prettier is a code formatter. 
+It enforces a consistent style by pasring your code, and reprinting is with its own rules that take the maximum line length into account, wrapping code when necessary. It works with Javascript, but also CSS, SCSS, JSON and more.
 
-https://en.wikipedia.org/wiki/Prettyprint
+I use Prettier for formatting my code, to make it cleaner and more concise, and for hierarchy and structure.
 
 
-## Research
-*  What formatters did you research and why did you chose a specific linter to install into your project?
-I use Prettier for formatting. I've used this since last year, to literally make my code 'prettier' and better to read.
