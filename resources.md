@@ -1,3 +1,47 @@
 # Resources
 
-This page can be used to cite the sources you used when writing this wiki.
+## Target Audience
+* https://peachesandblush.com/creating-a-target-market-for-your-skincare-product/
+
+## Version Control
+* https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+
+## Local Dev Environment
+* https://prettier.io/
+* Friendly Dark by Fukumi
+* Live Server by Ritwick Dey
+
+## Linters and Standards
+* https://eslint.org/
+
+## Templating engine and routing
+* https://handlebarsjs.com/
+* https://ejs.co/
+* https://pugjs.org/api/getting-started.html
+
+## Database Structure
+* https://www.mongodb.com/
+* https://www.mongodb.com/docs/manual/reference/method/db.collection.insertOne/
+* https://www.mongodb.com/docs/manual/reference/method/db.collection.find/
+
+## Progressive Enhancement
+* https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+
+## API's
+* https://api-ninjas.com/
+* https://unsplash.com/developers
+* https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+* https://developer.mozilla.org/en-US/docs/Web/API
+* https://aws.amazon.com/what-is/api/
+
+## Images in static
+### Noun Project
+* Filter icon by Danny Amacher, Back icon - Noun Project
+
+### Unsplash Images
+* Cheyenne Doig
+* Jessica Felicio
+* Cherrydeck
+* Curology
+* Fleur Kaan
+* Aiony Haust
