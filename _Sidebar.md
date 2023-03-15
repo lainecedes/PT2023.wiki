@@ -10,7 +10,6 @@
 * [🔧 - Version Control](https://github.com/lainecedes/PT2023/wiki/git)
 * [🤖 -  Local Dev Environment](https://github.com/lainecedes/PT2023/wiki/local)
 * [Linters and Standards](https://github.com/lainecedes/PT2023/wiki/linters)
-* [Deployment](https://github.com/lainecedes/PT2023/wiki/deployment)
 
 # Server-side
 * [👁️ -  Templating engine](https://github.com/lainecedes/PT2023/wiki/templating)
