@@ -9,11 +9,11 @@
 # Configuration
 * [🔧 - Version Control](https://github.com/lainecedes/PT2023/wiki/git)
 * [🤖 -  Local Dev Environment](https://github.com/lainecedes/PT2023/wiki/local)
-* [Linters and Standards](https://github.com/lainecedes/PT2023/wiki/linters)
+* [🧶 Linters and Standards](https://github.com/lainecedes/PT2023/wiki/linters)
 
 # Server-side
 * [👁️ -  Templating engine](https://github.com/lainecedes/PT2023/wiki/templating)
-* [Application structure](https://github.com/lainecedes/PT2023/wiki/structure)
+* [📱 Application structure](https://github.com/lainecedes/PT2023/wiki/structure)
 * [📊 - Database structure](https://github.com/lainecedes/PT2023/wiki/database)
 
 # Client-side
