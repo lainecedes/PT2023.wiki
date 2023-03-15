@@ -18,6 +18,9 @@
 * https://handlebarsjs.com/
 * https://ejs.co/
 * https://pugjs.org/api/getting-started.html
+* https://expressjs.com/
+* https://nodejs.org/en/
+* https://www.npmjs.com/
 
 ## Database Structure
 * https://www.mongodb.com/
@@ -38,7 +41,11 @@
 ### Noun Project
 * Filter icon by Danny Amacher, Back icon - Noun Project
 
-### Unsplash Images
+### Radiance
+* Cover art in README.md by Elaine Wilberforce
+* Home art and 404 art by Elaine Wilberforce
+
+### Unsplash Images (Profile Images)
 * Cheyenne Doig
 * Jessica Felicio
 * Cherrydeck
