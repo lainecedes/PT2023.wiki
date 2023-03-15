@@ -1,18 +1,26 @@
-# Templating
+# Templating engine/language
+A templating language or templating simplifies the creation of (HTML) documents. It uses a template and input object to generate HTML or other text formats. Templates look like regular HTML text with embedded expressions related to the language.
 
-Write about your templating engine.
+There are a lot of templating view languages. The most popular  are:
 
-*  What templating engines did you research?
-I've researched the templating engines hbs. This stands for handlebars.
-Apparently there's 3 versions of it that exist:
-hbs
-handlebars
-express-handlebars
+* `express-handlebars`
+* `Handlebars`
+* `EJS`
+* `PUG`
 
-These work similar but are slightly different in some way. I've found out while having errors with definitions while setting up my server file, so i've decided to go only with express-handlebars because it works better with express.
+## Research
 
-*  Why did you pick a specific templating engine?
-This was recommended
-*  What are useful features of the templating engine?
+One of the requirements in the project was to use a templating engine to further build your app. I’ve researched these 3 languages, and chose for express-handlebars. It’s a better variation of Handlebars, with good documentation, and it uses the same language guide as Handlebars, so there’s no need to learn anything more complex with it. It also works good with Express, and since I use Express, I thought, why not use a templating engine that compliments the web application framework that i'm also using.
 
-*  What additional features / plugins did you configure?
+EJS and PUG work similar with server side setup but are slightly different with the language in some way.
+
+
+## Handlebars and their variations
+It's important to know that Handlebars has 3 variations that you can download as a npm package. It's still Handlebars, but they all have their unique differences:
+
+* `npm install hbs`
+* `npm install handlebars`
+* `npm install express-handlebars`
+
+I've found out about this while having errors with definitions and extension file name (.handlebars vs .hbs) while setting up my server file, so i've decided to go only with express-handlebars for the reasons above.
+
