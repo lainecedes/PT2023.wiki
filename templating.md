@@ -15,6 +15,12 @@ One of the requirements in the project was to use a templating engine to further
 EJS and PUG work similar with server side setup but are slightly different with the language in some way.
 
 
+<img width="414" alt="Screenshot 2023-03-15 at 19 33 28" src="https://user-images.githubusercontent.com/65594330/225408834-f072c44b-5f1a-4757-92ef-37f2e1cd7461.png">
+
+
+
+
+
 ## Handlebars and their variations
 It's important to know that Handlebars has 3 variations that you can download as a npm package. It's still Handlebars, but they all have their unique differences:
 
