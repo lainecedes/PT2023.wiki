@@ -14,12 +14,6 @@
 ## Job Story 4
 4. When I want to search other people with similar interests, I want to filter on keywords or numbers, so I can have a relevant list of what I am seeking for
 
-## Job Story 5
-5.
-
-Methods that can be used for research:
-
-*  https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
 
 
 
