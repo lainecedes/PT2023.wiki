@@ -13,6 +13,9 @@
 
 ## Linters and Standards
 * https://eslint.org/
+* https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
+* https://en.wikipedia.org/wiki/Prettyprint
+* https://github.com/stylelint/stylelint
 
 ## Templating engine and routing
 * https://handlebarsjs.com/
