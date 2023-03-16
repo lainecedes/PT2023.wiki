@@ -14,7 +14,7 @@ Git is used in the command line interface (CLI) or what I call terminal. With th
 # Git strategy
 A git strategy is a way of writing and uploading your code.
 
-There are different strategies, you can make one yourself if you want to, or you can look more globally, like etiquette, where most developers show the best way to write your code properly and efficiently
+There are different strategies, you can make one yourself if you want to, or you can look more globally, like etiquette, where most developers show the best way to write your code properly and efficiently.
 
 ## Commits and push
 I commit and puch regularly when I work on my project now. Why do I do this?
@@ -29,13 +29,15 @@ I write my commit messages as short as possible, with important keywords about t
 Currently I use just the main branch.
 
 # Using Git and the CLI
+WHen I use Git and the command line interface in my project, I: 
+* Navigate to my repository using `cd` , `ls`
+* Work on my code
+* Look at my `git status` to see what files have been modified and if other files are in line to be pushed or not
+* Once I’m done with my code, I add singular files with `git add (file)` or if I have multiple, I use the command `git add .`
+* Once I’m done adding, I write a commit message using `git commit -m ‘message’`
+* Then I `git push`
 
-## Setup
-*  Are you using SSH or personal access token?
-* Did you encounter any problems while setting up GitHub?
+At the first setup,  I tried to push my code to Github, but it failed numerous times. Apparently they don’t accept passwords anymore but only SSH or fine grained tokens, so I made a fine grained token for myself to be able to push.
 
-## Commands
 
-*  Do you use the commandline and what commands do you typically use?
-*  Do you use a GUI or the version control build into your code editor?
 
