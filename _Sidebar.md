@@ -22,6 +22,5 @@
 * [💁🏾‍♀️ - Client-side Component](https://github.com/lainecedes/PT2023/wiki/component)
 
 # Meta
-* [Feedback](https://github.com/lainecedes/PT2023/wiki/feedback)
-* [Process](https://github.com/lainecedes/PT2023/wiki/process)
+* [Process and feedback](https://github.com/lainecedes/PT2023/wiki/process)
 * [Resources](https://github.com/lainecedes/PT2023/wiki/resources)
