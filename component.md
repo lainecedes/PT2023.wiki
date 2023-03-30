@@ -48,7 +48,12 @@ I've made a variable const that is a function, and named it validateForm. Along 
 
 This function checks if the value contains lowercase/uppercase letters and/or spaces. If this isn't the case (ex. only numbers), you will get an error with the message: Your name should only contain letters and spaces!
 
+![Schermafbeelding 2023-03-30 om 13 43 50](https://user-images.githubusercontent.com/65594330/228825748-23c8b297-8d96-4e01-a0f2-311e252f1da1.png)
+
+
 If the value is blank or only has a single space, you will get an error with the message: You have to fill in your name!
+
+![Schermafbeelding 2023-03-30 om 13 44 07](https://user-images.githubusercontent.com/65594330/228825789-eedae10f-2ab5-4361-8c4f-5702b858e6e6.png)
 
 
 With validation in the name, users submit their name correctly without any numbers or blank values (spaces). The name key value in JSON is also a string and not a number, so this prevents it from being submitted as a number.
@@ -60,6 +65,11 @@ This is how I did it in HTML as a fallback on the script.js file:
 <img width="670" alt="Screenshot 2023-03-30 at 13 25 21" src="https://user-images.githubusercontent.com/65594330/228821615-033a3bac-3914-42ad-bd0d-9ea632663e0a.png">
 
 With the `required` field, users have to put a name and age in the value box so that no blank info is submitted. This required attribute has a built in alert system that gives you a error (if you haven't put in your name or age yet ) or guides you into submitting the right values (age contains only numbers, etc).
+
+<img width="414" alt="Screenshot 2023-03-30 at 12 57 14" src="https://user-images.githubusercontent.com/65594330/228825383-35e32345-0bb0-4411-9064-cf58145024c2.png">
+<img width="414" alt="Screenshot 2023-03-30 at 12 57 27" src="https://user-images.githubusercontent.com/65594330/228825397-ff6eabec-3d0e-4acf-94f3-d33a117466ca.png">
+
+
 
 
 
