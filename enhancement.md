@@ -6,7 +6,7 @@ It’s creating a form of design where you have a simple website, but still usab
 
 Technology is constantly innovating and a lot of users and many people go with it. But there are groups that are behind, like older people that are less likely to update their browsers or buy a new phone, for example. By using progressive enhancement, you help make their user experience with browsing websites better, so that they won’t be limited.
 
-# Examples
+# Examples and my Progressive Enhancement
 An example of progressive enhancement, is web fonts, using API's or form validation, like I did for my progressive enhancement [here](https://github.com/lainecedes/PT2023/wiki/component).
 
 ## Web fonts
